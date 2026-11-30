@@ -24,6 +24,17 @@ in the evening in one timezone still agrees with the commit that carries it.
 
 ---
 
+## v1.10.15 - 2026-11-30
+
+### Fixed
+
+- **The weekly figure check failed** (PlaywrightAPWebsiteAutomation run
+  46489501100) after both QC READMEs moved. Figures now read AP-Harness-QC 1236
+  test cases and 468 requirements, AP-Model-QC 334 preconditions and 284
+  requirements. Only the figures move: the QC repositories are still removing
+  false positives from Grok's live findings, and the findings register still
+  names Gemini's `134206` alone.
+
 ## v1.10.14 - 2026-11-22
 
 ### Changed
