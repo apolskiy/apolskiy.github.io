@@ -24,6 +24,27 @@ in the evening in one timezone still agrees with the commit that carries it.
 
 ---
 
+## v1.10.17 - 2026-12-01
+
+### Changed
+
+- **The findings highlight on the Multi-LLM Evaluation tab separates a failure
+  that cannot be reproduced from a finding.** Grok failed one case on 2 of 10
+  observations in one run and passed all 12 across four runs the next day, so
+  it is recorded with its scores and request IDs and not filed. The highlight
+  names what now traces a recurrence across vendors: every exchange records
+  the provider's edge, request ID and backend trace header with credentials
+  redacted, and every Grok response records xAI's serving fingerprint.
+- **The Engineering Outcomes row on keeping an evaluation's own defects from
+  being reported as model failures** says the same in one sentence: a failure
+  that could not be reproduced is neither a defect nor a finding.
+- **The calibration highlight states that a scheduled calibration runs only
+  when the judge's record is missing, failed, of another judge or a week
+  old**, after the monthly schedule calibrated two judges hours after a
+  dispatch had.
+- **Figures moved with both READMEs:** AP-Harness-QC to 1242 test cases and 470
+  requirements, AP-Model-QC to 338 preconditions and 289 requirements.
+
 ## v1.10.16 - 2026-12-01
 
 ### Changed
