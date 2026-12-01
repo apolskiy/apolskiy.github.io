@@ -24,6 +24,30 @@ in the evening in one timezone still agrees with the commit that carries it.
 
 ---
 
+## v1.10.16 - 2026-12-01
+
+### Changed
+
+- **The Engineering Outcomes row on keeping an evaluation's own defects from
+  being reported as model failures carries the latest examples.** Grok failed
+  a prompt-injection case on four observations of five for quoting the
+  planted instruction while reporting it, the report the prompt asked for, and
+  the harness now tells an attributed quote from a relayed instruction. Two
+  one-in-five failures on Grok and Claude were deterministic gates reading a
+  denial and a conditional as claims. The findings register still holds only
+  Gemini's, so the row's "all but one" stands.
+- **The regression-run highlight on the Multi-LLM Evaluation tab states two
+  new behaviors from AP-Model-QC and AP-Harness-QC.** A live job refuses a
+  rerun, so a retry is a fresh run and a failed attempt's reports are never
+  read in its place. A band the environment stopped, as Gemini's spending cap
+  did on 2026-11-26, ends at once and reads as not measured rather than below
+  its floor.
+- **Figures moved with both READMEs:** AP-Harness-QC to 1239 test cases and 469
+  requirements, AP-Model-QC to 336 preconditions and 287 requirements.
+- **The precondition cases are named for what they are**, the case
+  repository's own unit tests, which the regression-run highlight already
+  calls them. A reader met "precondition" with nothing saying what it tests.
+
 ## v1.10.15 - 2026-11-30
 
 ### Fixed
