@@ -24,6 +24,17 @@ in the evening in one timezone still agrees with the commit that carries it.
 
 ---
 
+## v1.10.18 - 2026-12-02
+
+### Fixed
+
+- **The regression-run highlight on the Multi-LLM Evaluation tab said a red
+  band stops the next before it spends.** AP-Model-QC's regression run does the
+  opposite by design: each band waits for the one before it and runs even when
+  that band is red, so a failure never hides what the next band would have
+  measured, and only a failed unit test or calibration check stops the bands.
+  Grok run 44675326378 showed it, its P2-P4 band running after a red P1.
+
 ## v1.10.17 - 2026-12-01
 
 ### Changed
