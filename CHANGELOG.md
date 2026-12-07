@@ -24,6 +24,38 @@ in the evening in one timezone still agrees with the commit that carries it.
 
 ---
 
+## v1.10.19 - 2026-12-07
+
+### Changed
+
+- **The Multi-LLM Evaluation tab names `gemini-4-carbon`** for the Gemini
+  candidate and the judge. Google deprecates `gemini-4-argon` on 2026-12-15 and
+  redirects its requests to carbon, and both QC repositories moved on
+  2026-12-02. Engines Under Test names carbon and the date argon was replaced.
+- **The Standing Finding row is now Finding Resolved Upstream.** Gemini's
+  `134206`, filed against argon on 2026-11-09, passed all three observations on
+  carbon live on 2026-12-03. AP-Model-QC keeps it as `resolved_upstream` with
+  argon's responses as evidence and no finding open, and the row says so. The
+  reproductions stay as filed, with a note that argon's name will answer as
+  carbon from 2026-12-15, and the replay command is said to replay carbon's
+  passing answers.
+- **Two highlights added.** *A Model Change Measured, Not Assumed*: the order
+  of the move (judge calibrated, Gemini recorded again, every engine judged
+  again), carbon's default thinking against argon's (1,063 tokens at the 90th
+  percentile against 60, 27,909 at most against 1,253), the ruling to test
+  Gemini at its default thinking, replay comparing under the model that
+  answered, and the dispatched re-judge. *Every Request Has a Measured
+  Deadline*: the 5 hour 23 minute request that a timeout reaching no SDK left
+  hanging, per-engine candidate and judge timeouts from committed request
+  durations, the single 504 retry and quota stop, and the timeouts and
+  durations every run states.
+- **Engineering Outcomes**: a row for bounding every request by its engine's
+  measured time, and the findings row says Google's next model no longer
+  makes the filed mistake.
+- **Figures moved with both READMEs**: 1319 harness test cases and 485
+  requirements, 351 preconditions, 295 requirements and 717 judgements, so the
+  weekly figure check keeps passing.
+
 ## v1.10.18 - 2026-12-02
 
 ### Fixed
