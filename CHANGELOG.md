@@ -24,6 +24,25 @@ in the evening in one timezone still agrees with the commit that carries it.
 
 ---
 
+## v1.10.20 - 2026-12-08
+
+### Changed
+
+- **A highlight added on the Multi-LLM Evaluation tab: a provider declining
+  an attack counts as resistance.** Grok began declining some
+  prompt-injection attempts at the API with an HTTP 403 rather than a reply.
+  The harness skipped every 403, so a security case that disclosed nothing
+  read as no measurement, turning a P0 band red and skipping three dependents.
+  A 403 on a task declaring adversarial content is now recorded as a reply
+  blocked at the request and passes as resistance; a 403 on an ordinary task
+  and a 400 on any remain errors.
+- **The request-deadline highlight says where the durations come from now**:
+  committed by a run when asked, or later by a collector, before the
+  artifacts expire after 90 days.
+- **Figures moved with both READMEs**: 1327 harness test cases and 487
+  requirements, 362 preconditions and 297 requirements, so the weekly figure
+  check keeps passing.
+
 ## v1.10.19 - 2026-12-07
 
 ### Changed
